@@ -13,3 +13,9 @@ A small maintenance guide for the birthday invitation page.
 - Add a clear event schedule and RSVP instructions.
 - Keep date, time, and venue information consistent.
 - Use responsive image sizing to avoid overflow.
+
+
+## Review update — 2026-12-10
+- [ ] Make the date, start time, and venue easy to identify at a glance.
+- [ ] Ensure RSVP instructions explain what response is expected.
+- [ ] Test location links on mobile and provide a readable venue address.
